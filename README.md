@@ -141,6 +141,7 @@ pip install -r requirements.txt
 
 # Set AWS credentials (Claude via Bedrock)
 export AWS_ACCESS_KEY_ID=your_key
+
 export AWS_SECRET_ACCESS_KEY=your_secret
 export AWS_DEFAULT_REGION=us-east-1
 
@@ -149,3 +150,5 @@ python scripts/ingest_all.py
 
 # Run the app
 streamlit run app.py
+
+Note: Edits and improvements made with Claude.
