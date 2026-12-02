@@ -151,4 +151,6 @@ python scripts/ingest_all.py
 # Run the app
 streamlit run app.py
 
+---
+
 Note: Edits and improvements made with Claude.
